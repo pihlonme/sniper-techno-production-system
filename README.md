@@ -1,80 +1,31 @@
-# 🧠 Sniper Techno Production System
+# Sniper Techno Production System
 
-**The world's first consciousness-based techno production system**
+A creative techno production-system concept developed by the Sniper and Arrow Brothers.
 
-*Developed by the Sniper and Arrow Brothers - Engineering consciousness through sound*
+## Current repository status
 
----
+**Design scaffold — no installable release.** This checkout contains this README and two disabled installer entry points. It does not contain Ableton Live templates, samples, Max for Live devices, controller mappings or a verified asset archive. The GitHub source ZIP contains only the tracked files, not a complete production bundle.
 
-## 🔥 Complete System Overview
+## Planned template concepts
 
-This repository contains everything needed to transform your Ableton Live 12 setup into a consciousness-engineering powerhouse:
+| Concept | Tempo |
+|---|---:|
+| Berlin Consciousness Inducer | 145 BPM |
+| Acid Consciousness Rewiring Protocol | 147 BPM |
+| Swedish Precision Consciousness Engineering | 142 BPM |
+| Hardfloor Psychedelic Consciousness Protocol | 148 BPM |
+| Hardstyle Euphoria Consciousness Engine | 150 BPM |
 
-- **5 Consciousness-Engineered Templates** based on neurochemical research
-- **Complete MIDI Controller Integration** (DDJ-SX, APC Mini, F1 Kontrol)
-- **AI-Enhanced Production Scripts** for parameter automation
-- **Professional Sample Library** (500+ consciousness-optimized samples)
-- **Max for Live Devices** with consciousness automation
-- **Comprehensive Documentation** and setup guides
+These are artistic working titles and production concepts, not validated medical or neuroscience claims. The music's psychological effects are subjective.
 
----
+## Installation
 
-## 📥 Download Links
+Installation is disabled on macOS and Windows. Both entry points return a nonzero exit status without installing packages, creating directories or changing the Ableton User Library. Do not run historical installer revisions as administrator or use them to install an unverified asset bundle.
 
-### **🎯 Quick Download (Everything)**
-**[📦 Download Complete System](https://github.com/Pihlonme/sniper-techno-production-system/archive/refs/heads/main.zip)** *(All files - 2.3GB)*
+Before a release, inventory the actual templates, samples, presets, mappings and devices; establish distribution rights and hashes; define the supported Ableton editions and platforms; test a non-destructive installer in an isolated library, with explicit destination selection and rollback. Validate the package and documentation together.
 
-### **🚀 Direct Installers**
-- **[🍎 macOS Installer](https://github.com/Pihlonme/sniper-techno-production-system/raw/main/install.command)** *(One-click setup)*
-- **[🪟 Windows Installer](https://github.com/Pihlonme/sniper-techno-production-system/raw/main/install.bat)** *(One-click setup)*
+The prior installer prototypes and creative specification remain in Git history.
 
----
+## Credits
 
-## 🧠 The 5 Consciousness Templates
-
-### 1. **Berlin Consciousness Inducer** (145 BPM)
-**Psychology:** Induces trance-like states through repetitive patterns  
-**Neurochemical Targets:** Dopamine release, Alpha brainwave induction  
-
-### 2. **Acid Consciousness Rewiring Protocol** (147 BPM)  
-**Psychology:** Aggressive consciousness alteration through acid sequences  
-**Neurochemical Targets:** Adrenaline surge, Synaptic rewiring, Endorphin flood  
-
-### 3. **Swedish Precision Consciousness Engineering** (142 BPM)
-**Psychology:** Surgical precision in consciousness manipulation (Cari Lekebusch style)  
-**Neurochemical Targets:** Flow state induction, Precision euphoria, Controlled transcendence  
-
-### 4. **Hardfloor Psychedelic Consciousness Protocol** (148 BPM)
-**Psychology:** Psychedelic consciousness expansion through acid house fusion  
-**Neurochemical Targets:** Psychedelic receptor activation, Sensory expansion, Reality distortion  
-
-### 5. **Hardstyle Euphoria Consciousness Engine** (150 BPM)
-**Psychology:** Maximum euphoria through hardstyle consciousness techniques (DJ Arne style)  
-**Neurochemical Targets:** Endorphin flood, Adrenaline maximum, Collective euphoria  
-
----
-
-## 🚀 Installation Instructions
-
-### **Quick Install (Recommended):**
-1. **Download Complete System** [above link]
-2. **Extract** to your Downloads folder
-3. **macOS:** Double-click `install.command` 
-   **Windows:** Right-click `install.bat` > "Run as administrator"
-4. **Enter password** when prompted (macOS only)
-5. **Restart Ableton Live 12**
-6. **Templates appear** in Browser > User Library > Templates
-
----
-
-## 🙏 Credits
-
-**Created by:** The Sniper and Arrow Brothers  
-**GitHub:** [@Pihlonme](https://github.com/Pihlonme)  
-**Inspired by:** Jeff Mills, Cari Lekebusch, Berlin Underground, Hardfloor, DJ Arne L II  
-
----
-
-**⚡ Ready to engineer consciousness through sound? Download and start creating legendary techno! ⚡**
-
-*"We don't just make music - we rewire consciousness itself"* - The Sniper and Arrow Brothers
+Created by the Sniper and Arrow Brothers. Inspired by Jeff Mills, Cari Lekebusch, Berlin Underground, Hardfloor and DJ Arne L II.
